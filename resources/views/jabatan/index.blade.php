@@ -12,7 +12,13 @@
             <div class="card">
                 <div class="card-header">
                     <h2 class="card-title"><strong>Table Data Jabatan</strong></h2>
-                    <a href="{{ route('jabatan.create') }}" class="btn btn-primary btn-md float-right"> Tambah Jabatan</a>
+                    <div class="float-right">
+                    <a href="{{ route('jabatan.create') }}" class="btn btn-primary btn-md"> Tambah Jabatan</a>
+                    <a href="{{ route('print.jabatan') }}" class="btn btn-info btn-md"><span class="fas fa-file"></span> Print Jabatan</a>
+                    <a href="{{ route('grafik.jabatan') }}" class="btn btn-danger btn-md"> Grafik Jabatan</a>
+                    <a href="{{ route('export.excel') }}" class="btn btn-success btn-md"><span class="fas fa-file-excel"></span> Export Excel</a>
+                    </div>
+                    
                 </div>
                 <div class="card-body">
                     <div class="table-responsive">
