@@ -327,6 +327,11 @@ return [
             'icon' => 'fas fa-fw fa-briefcase',
         ],
         [
+            'text' => 'Jabatan Karyawan',
+            'route' => 'jabatan-karyawan.index',
+            'icon' => 'fas fa-fw fa-user-tie',
+        ],
+        [
             'text' => 'change_password',
             'url' => 'admin/settings',
             'icon' => 'fas fa-fw fa-lock',
@@ -443,7 +448,7 @@ return [
             ],
         ],
         'Select2' => [
-            'active' => false,
+            'active' => true,
             'files' => [
                 [
                     'type' => 'js',

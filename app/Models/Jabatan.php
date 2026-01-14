@@ -34,4 +34,12 @@ class Jabatan extends Model
      * @var bool
      */
     public $timestamps = false;
+
+    /**
+     * Get the jabatan karyawan records for the jabatan.
+     */
+    public function jabatanKaryawans()
+    {
+        return $this->hasMany(JabatanKaryawan::class, 'jabatan_id');
+    }
 }
